@@ -15,11 +15,10 @@ Fossils from the Burgess Shale to the mammoth, shells and corals, insects, whale
 | Step up to a work | click it |
 | Plan, tours, catalogue | the buttons at the top right |
 
-## Licences
+## Sources and their licences
 
 | Part | Licence |
 |---|---|
-| Code, building and label texts | MIT, see `LICENSE` |
 | 3D scans, X-rays and photographs of the Smithsonian Institution, except the six below | CC0 |
 | Pictures of the National Gallery of Art, Washington, and the Cleveland Museum of Art | CC0 / open access |
 | Haeckel's plates, scanned by the Smithsonian Libraries | public domain |
