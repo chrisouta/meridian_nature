@@ -1,10 +1,10 @@
 # The Meridian: Natural History
 
-A museum of natural history to walk through in the browser: 1,024 real specimens, X-rays, drawings and prints in 19 rooms, with labels in English, Japanese and Chinese.
+A museum of natural history to walk through in the browser: 1,009 real specimens, X-rays, drawings and prints in 19 rooms, with labels in English, Japanese and Chinese.
 
 **Visit: https://chrisouta.github.io/meridian_nature/**
 
-Fossils from the Burgess Shale to the mammoth, shells and corals, insects, whales, birds, primates, minerals, meteorites, plants, and all one hundred plates of Ernst Haeckel's *Art Forms in Nature*. It is a sister of [The Meridian](https://chrisouta.github.io/meridian_museum/), the general museum.
+Fossils from the Burgess Shale to the mammoth, shells and corals, insects, whales, birds, primates, minerals, meteorites, plants, and all one hundred plates of Ernst Haeckel's *Art Forms in Nature*. It is one of the sister houses of [The Meridian](https://chrisouta.github.io/meridian_museum/), and every work has its place in only one of them.
 
 ## Walking
 
