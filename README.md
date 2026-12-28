@@ -4,6 +4,8 @@ A museum of natural history to walk through in the browser: 1,009 real specimens
 
 **Visit: https://chrisouta.github.io/meridian_nature/**
 
+It is one of fourteen museums in the gardens round a lake. The gate at the end of its garden leads out into [the valley](https://chrisouta.github.io/meridian_museum/), and from there to all the others.
+
 Fossils from the Burgess Shale to the mammoth, shells and corals, insects, whales, birds, primates, minerals, meteorites, plants, and all one hundred plates of Ernst Haeckel's *Art Forms in Nature*. It is one of the sister houses of [The Meridian](https://chrisouta.github.io/meridian_museum/), and every work has its place in only one of them.
 
 ## Walking
@@ -13,7 +15,7 @@ Fossils from the Burgess Shale to the mammoth, shells and corals, insects, whale
 | Move | W A S D or the arrow keys; on a touchscreen, the stick at the lower left |
 | Look | drag, or press F for mouse look |
 | Step up to a work | click it |
-| Plan, tours, catalogue | the buttons at the top right |
+| Map, tours, catalogue, evening | the buttons at the top right |
 
 ## Sources and their licences
 
